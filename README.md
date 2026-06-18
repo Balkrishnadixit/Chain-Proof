@@ -1,6 +1,5 @@
 # Chain-Proof
 
-# Chain Proof
 
 A document should be easy to verify and impossible to silently alter.
 
